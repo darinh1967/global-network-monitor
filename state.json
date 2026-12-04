@@ -1,5 +1,20 @@
 {
   "events": {
+    "1a9208ad3d062e666e03": {
+      "alert_count": 0,
+      "asns": "3816",
+      "description": "A routing problem caused a significant drop in Internet traffic from Movistar Colombia (AS3816), as nearly half its IPv4 space was withdrawn from BGP.",
+      "ended": "2026-12-03T15:00:00Z",
+      "first_seen": "2026-12-04T07:26:17.075993+00:00",
+      "last_action": "NEW_NO_ALERT",
+      "last_alerted": null,
+      "last_seen": "2026-12-04T07:26:17.075993+00:00",
+      "location": "Unknown",
+      "score": 0,
+      "severity": "LOW",
+      "started": "2026-12-03T13:00:00Z",
+      "status": "RESOLVED"
+    },
     "4c2abbc636d1c65ede58": {
       "alert_count": 0,
       "asns": "27653",
