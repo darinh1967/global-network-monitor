@@ -30,6 +30,21 @@
       "started": "2026-11-24T20:00:00Z",
       "status": "RESOLVED"
     },
+    "67719505a985d991a956": {
+      "alert_count": 0,
+      "asns": "Unknown",
+      "description": "A power outage across the island of Tahiti caused a significant drop in Internet traffic in French Polynesia, across all major providers.",
+      "ended": "2026-12-03T23:30:00Z",
+      "first_seen": "2026-12-04T16:22:52.634461+00:00",
+      "last_action": "NEW_NO_ALERT",
+      "last_alerted": null,
+      "last_seen": "2026-12-04T16:22:52.634461+00:00",
+      "location": "PF",
+      "score": 50,
+      "severity": "MEDIUM",
+      "started": "2026-12-03T20:15:00Z",
+      "status": "RESOLVED"
+    },
     "678175d6f576d3f93f67": {
       "alert_count": 0,
       "asns": "27653",
