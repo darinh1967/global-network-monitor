@@ -61,19 +61,19 @@
       "status": "ONGOING"
     },
     "6a9086d1ec0e630e2626": {
-      "alert_count": 1,
+      "alert_count": 2,
       "asns": "Unknown",
       "description": "A severe storm caused power outages in Asunci\u00f3n and Central Department, resulting in a significant drop in Internet traffic across Paraguay.",
-      "ended": "ONGOING",
+      "ended": "2026-12-10T09:30:00Z",
       "first_seen": "2026-12-09T21:56:46.365861+00:00",
-      "last_action": "NEW_ALERT",
-      "last_alerted": "2026-12-09T21:56:46.365861+00:00",
-      "last_seen": "2026-12-09T21:56:46.365861+00:00",
+      "last_action": "RESOLVED",
+      "last_alerted": "2026-12-10T10:20:36.365573+00:00",
+      "last_seen": "2026-12-10T10:20:36.365573+00:00",
       "location": "PY",
-      "score": 60,
-      "severity": "HIGH",
+      "score": 50,
+      "severity": "MEDIUM",
       "started": "2026-12-09T00:45:00Z",
-      "status": "ONGOING"
+      "status": "RESOLVED"
     },
     "76d58e204c9d24f09fb4": {
       "alert_count": 0,
