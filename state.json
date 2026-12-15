@@ -164,6 +164,21 @@
       "severity": "MEDIUM",
       "started": "2026-11-23T15:30:00Z",
       "status": "RESOLVED"
+    },
+    "f43b5e276ef627e24e81": {
+      "alert_count": 0,
+      "asns": "32934",
+      "description": "A Meta outage disrupted several of its services, including Facebook, Instagram, WhatsApp, Messenger and Muse",
+      "ended": "2026-12-14T06:30:00Z",
+      "first_seen": "2026-12-15T02:56:36.135030+00:00",
+      "last_action": "NEW_NO_ALERT",
+      "last_alerted": null,
+      "last_seen": "2026-12-15T02:56:36.135030+00:00",
+      "location": "Unknown",
+      "score": 0,
+      "severity": "LOW",
+      "started": "2026-12-14T04:00:00Z",
+      "status": "RESOLVED"
     }
   }
 }
