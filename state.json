@@ -179,6 +179,21 @@
       "severity": "LOW",
       "started": "2026-12-14T04:00:00Z",
       "status": "RESOLVED"
+    },
+    "f68772db259ff16daf86": {
+      "alert_count": 0,
+      "asns": "3816",
+      "description": "Movistar Colombia (Colombia Telecomunicaciones) experienced a major disruption to its fixed and mobile Internet services",
+      "ended": "ONGOING",
+      "first_seen": "2026-12-15T22:56:00.725373+00:00",
+      "last_action": "NEW_NO_ALERT",
+      "last_alerted": null,
+      "last_seen": "2026-12-15T22:56:00.725373+00:00",
+      "location": "Unknown",
+      "score": 10,
+      "severity": "LOW",
+      "started": "2026-12-15T19:30:00Z",
+      "status": "ONGOING"
     }
   }
 }
